@@ -47,19 +47,16 @@
       "min_sell_date": "2026-12-18",
       "rationale": "Price model: 95% confidence (mode: core). News sentiment mixed/neutral (+0.10). Technicals lean bearish (score 0.19). Sample headline: \"Trane Technologies Appoints Ken Bowles, EVP and CFO of Smurfit Westrock, and Patrick Kennedy, former\"",
       "mode": "core"
+    },
+    "MSI": {
+      "entry_date": "2026-12-29",
+      "min_sell_date": "2026-12-31",
+      "rationale": "Price model: 94% confidence (mode: long_horizon). News sentiment positive (+0.26). Technicals lean bullish (score 0.94). Sample headline: \"Axon Is Down 21.8% in 2026 While Motorola Gained 49.3%. Q4 Cash Is the Next Test\" (executed from deferred queue)",
+      "mode": "long_horizon"
     }
   },
-  "deferred_orders": [
-    {
-      "ticker": "MSI",
-      "dollar_amount": 20685.49,
-      "rationale": "Price model: 94% confidence (mode: long_horizon). News sentiment positive (+0.26). Technicals lean bullish (score 0.94). Sample headline: \"Axon Is Down 21.8% in 2026 While Motorola Gained 49.3%. Q4 Cash Is the Next Test\"",
-      "mode": "long_horizon",
-      "queued_at": "2026-12-29T13:09:16.907245",
-      "target_time": "2026-12-29T09:30:00-05:00"
-    }
-  ],
+  "deferred_orders": [],
   "meta": {
-    "run_counter": 434
+    "run_counter": 435
   }
 }
