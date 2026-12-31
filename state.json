@@ -49,8 +49,17 @@
       "mode": "long_horizon"
     }
   },
-  "deferred_orders": [],
+  "deferred_orders": [
+    {
+      "ticker": "TDG",
+      "dollar_amount": 8541.5,
+      "rationale": "Price model: 96% confidence (mode: long_horizon). News sentiment mixed/neutral (+0.05). Technicals lean bullish (score 0.94). Sample headline: \"TransDigm's Extant Aerospace Completes Acquisition of Woodward Product Lines\"",
+      "mode": "long_horizon",
+      "queued_at": "2026-12-31T22:50:39.620145",
+      "target_time": "2027-01-04T09:30:00-05:00"
+    }
+  ],
   "meta": {
-    "run_counter": 442
+    "run_counter": 443
   }
 }
