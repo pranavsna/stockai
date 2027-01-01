@@ -57,9 +57,17 @@
       "mode": "long_horizon",
       "queued_at": "2026-12-31T22:50:39.620145",
       "target_time": "2027-01-04T09:30:00-05:00"
+    },
+    {
+      "ticker": "PANW",
+      "dollar_amount": 8541.46,
+      "rationale": "Price model: 96% confidence (mode: long_horizon). News sentiment mixed/neutral (+0.07). Technicals lean bullish (score 0.94). Sample headline: \"Billionaire Bill Ackman Warns of a \u2018Massive\u2019 Cybersecurity Threat and These 2 Stocks Could Benefit\"",
+      "mode": "long_horizon",
+      "queued_at": "2027-01-01T18:58:29.238223",
+      "target_time": "2027-01-04T09:30:00-05:00"
     }
   ],
   "meta": {
-    "run_counter": 445
+    "run_counter": 446
   }
 }
